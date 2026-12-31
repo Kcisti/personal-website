@@ -1,4 +1,4 @@
-# 🌐 Personal Portfolio — Marco Filippelli
+# 🌐 Personal Website — Marco Filippelli
 
 > A fast, responsive, vanilla-built portfolio for a Computer Science student who cares about both code and interface.
 
