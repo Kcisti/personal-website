@@ -1,15 +1,47 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#000000">
-  <meta name="description" content="Marco Filippelli — Computer Science student at University of Turin. Web & mobile developer with Python, C, JavaScript and Capacitor. Available for internships.">
+  <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Marco Filippelli — Computer Science student at University of
+   Turin. Web & mobile developer with Python, C, JavaScript and Capacitor. Available for internships.">
   <title>Marco Filippelli — Web & Mobile Developer</title>
+
   <script>document.documentElement.classList.add('js');</script>
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Marco Filippelli — Web & Mobile Developer">
+  <meta property="og:description" content="Computer Science student at the University of Turin. Web &
+   mobile developer with Python, C, JavaScript and Capacitor.">
+  <meta property="og:site_name" content="Marco Filippelli">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Marco Filippelli — Web & Mobile Developer">
+  <meta name="twitter:description" content="Computer Science student at the University of Turin. 
+  Web & mobile developer with Python, C, JavaScript and Capacitor.">
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Marco Filippelli",
+      "jobTitle": "Web & Mobile Developer",
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Turin" },
+      "knowsAbout": ["Python", "C", "JavaScript", "HTML", "CSS", "Web Development", 
+      "Mobile Development", "Git"],
+      "sameAs": ["https://github.com/Kcisti"]
+    }
+  </script>
+
   <link rel="stylesheet" href="src/style.css">
+  <link rel="stylesheet" href="src/mobile.css">
 </head>
+
 <body>
+
+<a class="skip-link" href="#main-content">Skip to content</a>
 
 <svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
   <symbol id="i-github" viewBox="0 0 24 24">
@@ -22,7 +54,7 @@
     <a href="#home" class="nav__brand">Marco Filippelli.</a>
 
     <nav class="nav__menu" aria-label="Primary">
-      <a href="#home"     class="nav__link is-active">Home</a>
+      <a href="#home"     class="nav__link is-active" aria-current="location">Home</a>
       <a href="#about"    class="nav__link">About</a>
       <a href="#skills"   class="nav__link">Skills</a>
       <a href="#projects" class="nav__link">Projects</a>
@@ -30,24 +62,22 @@
     </nav>
 
     <div class="nav__actions">
-      <button class="nav__theme" aria-label="Toggle theme" type="button">
-        <svg class="icon icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
-          <circle cx="12" cy="12" r="4"/>
-          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
-        </svg>
-        <svg class="icon icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-        </svg>
-      </button>
-
+      <div class="nav__actions">
+      <div class="nav__actions">
       <button class="nav__toggle" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu" type="button">
-        <span></span><span></span>
+        <svg class="nav__toggle-icon" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+          <path class="line line1" d="M 20,29.000046 H 80.000231 C 80.000231,29.000046 94.498839,28.817352 94.532987,66.711331 94.543142,77.980673 90.966081,81.670246 85.259173,81.668997 79.552261,81.667751 75.000211,74.999942 75.000211,74.999942 L 25.000021,25.000058" />
+          <path class="line line2" d="M 20,50 H 80" />
+          <path class="line line3" d="M 20,70.999954 H 80.000231 C 80.000231,70.999954 94.498839,71.182648 94.532987,33.288669 94.543142,22.019327 90.966081,18.329754 85.259173,18.331003 79.552261,18.332249 75.000211,25.000058 75.000211,25.000058 L 25.000021,74.999942" />
+        </svg>
       </button>
+    </div>
+    </div>
     </div>
   </div>
 </header>
 
-<div class="sheet" id="mobile-menu" aria-hidden="true">
+<div class="sheet" id="mobile-menu" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Site menu">
   <nav class="sheet__inner" aria-label="Mobile">
     <a href="#home"     class="sheet__link">Home</a>
     <a href="#about"    class="sheet__link">About</a>
@@ -58,7 +88,7 @@
 </div>
 <div class="scrim" id="scrim" hidden></div>
 
-<main>
+<main id="main-content">
 
   <section id="home" class="hero">
     <div class="container">
@@ -104,9 +134,7 @@
 
   <section id="about" class="section">
     <div class="container">
-      <h2 class="section__title reveal">
-        A computer science student<br>who loves to build.
-      </h2>
+      <h2 class="section__title reveal">A computer science student who loves to build.</h2>
 
       <div class="about">
         <div class="card card--pad reveal">
